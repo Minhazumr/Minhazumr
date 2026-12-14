@@ -28,10 +28,10 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 
 | Project | What it is |
 | --- | --- |
-| **[TinyB](https://github.com/Minhazumr/TinyB)** | 🐝 A ≤5 MB offline Bangla / Banglish / English structured-understanding engine. Transaction parsing is the flagship; intent, temporal, context, and entity understanding are in development. |
+| **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** | 🪶 A ≤5 MB offline Bangla / Banglish / English structured-understanding engine. Transaction parsing is the flagship; intent, temporal, context, and entity understanding are in development. |
 | **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator. |
 
-> I state limits as prominently as results — see TinyB's README and evaluation notes for what is measured, what is synthetic, and what is not yet claimed.
+> I state limits as prominently as results — see TinyBangla's README and evaluation notes for what is measured, what is synthetic, and what is not yet claimed.
 
 ## 🧭 How I work
 
@@ -62,7 +62,7 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 
 ## 📌 Start here
 
-1. **[TinyB](https://github.com/Minhazumr/TinyB)** — offline Bangla/Banglish/English understanding in ≤5 MB.
+1. **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** — offline Bangla/Banglish/English understanding in ≤5 MB.
 2. **[Amulator](https://github.com/Minhazumr/Amulator)** — agent-first Android testing.
 
 ---
