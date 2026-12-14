@@ -1,6 +1,6 @@
 # Hi, I'm Md Minhaz Uddin Majumder 👋
 
-### UX Designer from Bangladesh — building products for the world.
+### UX/Product Designer from Bangladesh — building products for the world.
 
 Bangladesh is my origin and my starting point, not my boundary. My ambition is **global**, not only Bangla: I want to design products that work for people across languages and conditions. Where my work starts with Bangla/Banglish, that is a proving ground — not a ceiling.
 
@@ -16,7 +16,7 @@ I love **agent-first design**: products where agents are first-class operators, 
 
 ## 🤖 How I build: I lead agent teams
 
-To be honest about my role: **I do not claim coding expertise.** I am a UX designer, and the code in my projects is **AI-assisted / agent-orchestrated**.
+To be honest about my role: **I do not claim coding expertise.** I am a UX/product designer, and the code in my projects is **AI-assisted / agent-orchestrated**.
 
 What I do is **lead and orchestrate 3 teams of 40+ agents**. I design the roles, the flows, and the handoffs between them — who researches, who designs, who builds, who tests, and who reviews — and I set the review gates where work has to prove itself before it moves on.
 
@@ -43,7 +43,7 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 ## 🛠️ Skills & tools
 
 **Design**
-`UX Design` · `Product Design`
+`UX/Product Design`
 
 **Agent leadership**
 `Agent Orchestration` · `Role & Flow Design` · `Handoffs & Review Gates`
@@ -67,4 +67,4 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 
 ---
 
-*Open to conversations about UX design, agent-first products, and building globally from Bangladesh — reach me via [LinkedIn](https://www.linkedin.com/in/minhazum/).*
+*Open to conversations about UX/product design, agent-first products, and building globally from Bangladesh — reach me via [LinkedIn](https://www.linkedin.com/in/minhazum/).*
