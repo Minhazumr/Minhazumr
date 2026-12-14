@@ -35,7 +35,7 @@ I design user-centered digital products and prototype them in code. My current w
 `UX / Product Design` · `User Research` · `Usability Testing` · `Information Architecture` · `Interaction Design` · `Wireframing` · `Prototyping` · `Visual Design`
 
 **Design tools**
-`Figma` · `Adobe XD` · `Illustrator` · `Photoshop`
+`Figma` · `Photoshop (basic)`
 
 **Build & prototype**
 `HTML` · `CSS` · `Kotlin (Android)` · `Python` · `Git & GitHub`
