@@ -1,8 +1,12 @@
 # Hi, I'm Md Minhaz Uddin Majumder 👋
 
-### UX / Product Designer — designing for how Bangladesh actually types, taps, and keeps records.
+### UX Designer from Bangladesh — building products for the world.
 
-I design user-centered digital products and prototype them in code. My current work explores **offline-first, Bangla/Banglish-first** experiences: tools that stay small, private, and usable on everyday phones — and that ask for confirmation instead of guessing when something is ambiguous.
+Bangladesh is my origin and my starting point, not my boundary. My ambition is **global**, not only Bangla: I want to design products that work for people across languages and conditions. Where my work starts with Bangla/Banglish, that is a proving ground — not a ceiling.
+
+I love **agent-first design**: products where agents are first-class operators, people set the intent and make the decisions, and the interface makes it clear what an agent did, what it is unsure about, and where a human needs to step in.
+
+**Background:** BBA in Management · Google UX Design Certificate
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-minhazum-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/minhazum/)
 [![Dribbble](https://img.shields.io/badge/Dribbble-MinhazUM-EA4C89?style=flat-square&logo=dribbble&logoColor=white)](https://dribbble.com/MinhazUM)
@@ -10,38 +14,45 @@ I design user-centered digital products and prototype them in code. My current w
 
 ---
 
+## 🤖 How I build: I lead agent teams
+
+To be honest about my role: **I do not claim coding expertise.** I am a UX designer, and the code in my projects is **AI-assisted / agent-orchestrated**.
+
+What I do is **lead and orchestrate 3 teams of 40+ agents**. I design the roles, the flows, and the handoffs between them — who researches, who designs, who builds, who tests, and who reviews — and I set the review gates where work has to prove itself before it moves on.
+
+The agents execute. **The direction, the trade-offs, and the final decisions are mine.**
+
 ## 🔭 What I'm building
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| **BASE** | An AI-powered Android accounting engine that converts unstructured natural language into a synchronized ledger. | Private repo, in development |
-| **[TinyB](https://github.com/Minhazumr/TinyB)** | 🐝 A ≤5 MB offline Bangla / Banglish / English structured-understanding engine. Transaction parsing is the flagship; intent, temporal, context, and entity understanding are in development. | Public repo |
-| **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator. | Public repo |
-| **FAIR** | A product-design exploration in development. | In development, no public repo yet |
-| **Daak** | A product-design exploration in development. | In development, no public repo yet |
+**Agent-first products** — personal projects, built AI-assisted under my direction. The public ones:
+
+| Project | What it is |
+| --- | --- |
+| **[TinyB](https://github.com/Minhazumr/TinyB)** | 🐝 A ≤5 MB offline Bangla / Banglish / English structured-understanding engine. Transaction parsing is the flagship; intent, temporal, context, and entity understanding are in development. |
+| **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator. |
 
 > I state limits as prominently as results — see TinyB's README and evaluation notes for what is measured, what is synthetic, and what is not yet claimed.
 
 ## 🧭 How I work
 
-- **Start from real language and real constraints** — Bangla script, Banglish spelling variants, mixed-language input, low-end phones, intermittent connectivity.
-- **Design the ambiguous states, not just the happy path** — unknown, partially understood, and needs-clarification are first-class outcomes.
-- **Prototype to learn** — from wireframes and interactive prototypes to working Android / Python builds that can be tested honestly.
-- **Keep it private by default** — on-device where possible; no invented data, no silent recording.
+- **Global ambition, honest starting point** — from Bangladesh, for the world.
+- **Agent-first, human-accountable** — agents work inside roles and flows I design; I own the direction and the decisions.
+- **Design the ambiguous states, not just the happy path** — unknown, partially understood, and needs-clarification are first-class outcomes, for people and for agents.
+- **Evaluate, don't assume** — work passes review gates and honest checks before I call it done.
 
 ## 🛠️ Skills & tools
 
-**Product & UX design**
-`UX / Product Design` · `User Research` · `Usability Testing` · `Information Architecture` · `Interaction Design` · `Wireframing` · `Prototyping` · `Visual Design`
+**Design**
+`UX Design` · `Product Design`
+
+**Agent leadership**
+`Agent Orchestration` · `Role & Flow Design` · `Handoffs & Review Gates`
 
 **Design tools**
 `Figma` · `Photoshop (basic)`
 
-**Build & prototype**
-`HTML` · `CSS` · `Kotlin (Android)` · `Python` · `Git & GitHub`
-
-**Focus areas**
-`Offline-first products` · `Bangla / Banglish UX` · `Fintech & record-keeping` · `On-device intelligence` · `Agent-first tooling`
+**Education & certification**
+`BBA in Management` · `Google UX Design Certificate`
 
 ## 🎨 Portfolio & links
 
@@ -51,10 +62,9 @@ I design user-centered digital products and prototype them in code. My current w
 
 ## 📌 Start here
 
-1. **[TinyB](https://github.com/Minhazumr/TinyB)** — the public flagship: offline Bangla/Banglish/English understanding in ≤5 MB.
+1. **[TinyB](https://github.com/Minhazumr/TinyB)** — offline Bangla/Banglish/English understanding in ≤5 MB.
 2. **[Amulator](https://github.com/Minhazumr/Amulator)** — agent-first Android testing.
-3. **BASE, FAIR & Daak** — in development; public write-ups will be linked here when they are ready to share.
 
 ---
 
-*Open to conversations about UX/product design, Bangla-first interfaces, and offline-first product building — reach me via [LinkedIn](https://www.linkedin.com/in/minhazum/).*
+*Open to conversations about UX design, agent-first products, and building globally from Bangladesh — reach me via [LinkedIn](https://www.linkedin.com/in/minhazum/).*
