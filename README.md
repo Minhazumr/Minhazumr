@@ -1,10 +1,10 @@
 # Hi, I'm Md Minhaz Uddin Majumder 👋
 
-### UX/Product Designer from Bangladesh — building products for the world.
+### UX/Product Designer from Bangladesh — building globally.
 
-Bangladesh is my origin and my starting point, not my boundary. My ambition is **global**, not only Bangla: I want to design products that work for people across languages and conditions. Where my work starts with Bangla/Banglish, that is a proving ground — not a ceiling.
+Bangladesh is my origin and my starting point, not my boundary. My ambition is **global**: I want to design products that work for people across languages and conditions. Where my work starts with Bangla/Banglish, that is a proving ground — not a ceiling.
 
-I love **agent-first design**: products where agents are first-class operators, people set the intent and make the decisions, and the interface makes it clear what an agent did, what it is unsure about, and where a human needs to step in.
+I run an **independent practice** built around **agent-team orchestration**: products where agents are first-class operators, people set the intent and make the decisions, and the interface makes it clear what an agent did, what it is unsure about, and where a human needs to step in.
 
 **Background:** BBA in Management · Google UX Design Certificate
 
@@ -18,7 +18,7 @@ I love **agent-first design**: products where agents are first-class operators, 
 
 To be honest about my role: **I do not claim coding expertise.** I am a UX/product designer, and the code in my projects is **AI-assisted / agent-orchestrated**.
 
-What I do is **lead and orchestrate 3 teams of 40+ agents**. I design the roles, the flows, and the handoffs between them — who researches, who designs, who builds, who tests, and who reviews — and I set the review gates where work has to prove itself before it moves on.
+What I do is **lead and orchestrate agent teams**. I design the roles, the flows, and the handoffs between them — who researches, who designs, who builds, who tests, and who reviews — and I set the review gates where work has to prove itself before it moves on.
 
 The agents execute. **The direction, the trade-offs, and the final decisions are mine.**
 
@@ -28,43 +28,34 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 
 | Project | What it is |
 | --- | --- |
-| **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** | 🪶 A ≤5 MB offline Bangla / Banglish / English structured-understanding engine. Transaction parsing is the flagship; intent, temporal, context, and entity understanding are in development. |
-| **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator. |
+| **[FAIR](https://github.com/Minhazumr/FAIR)** | ⚖️ Fairness Automated Integrity Register — public, **MIT-licensed**, **zero-money** and **headless** trust infrastructure: commitments with evidence, deterministic resolution, and signed receipts. FAIR never holds, moves, or settles funds. |
+| **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** | 🪶 A **≤2 MB** offline Bangla / Banglish / English model — small enough to run where connectivity and hardware are limited. |
+| **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator, designed for **agents and humans** working together. |
+| **[Mizu Field Notes](https://github.com/Minhazumr/mizu-field-notes)** | Field notes from building in the open — what I tried, what I learned, and what I would do differently. |
 
-> I state limits as prominently as results — see TinyBangla's README and evaluation notes for what is measured, what is synthetic, and what is not yet claimed.
+> I state limits as prominently as results — see each project's README and evaluation notes for what is proven, what is partial, and what is still unknown.
 
 ## 🧭 How I work
 
 - **Global ambition, honest starting point** — from Bangladesh, for the world.
 - **Agent-first, human-accountable** — agents work inside roles and flows I design; I own the direction and the decisions.
-- **Design the ambiguous states, not just the happy path** — unknown, partially understood, and needs-clarification are first-class outcomes, for people and for agents.
+- **Design the ambiguous states, not just the happy path** — unknown, partially understood, and needs-review are first-class states.
 - **Evaluate, don't assume** — work passes review gates and honest checks before I call it done.
 
 ## 🛠️ Skills & tools
 
 **Design**
+
 `UX/Product Design`
 
 **Agent leadership**
+
 `Agent Orchestration` · `Role & Flow Design` · `Handoffs & Review Gates`
 
 **Design tools**
+
 `Figma` · `Photoshop (basic)`
 
 **Education & certification**
+
 `BBA in Management` · `Google UX Design Certificate`
-
-## 🎨 Portfolio & links
-
-- **Portfolio / design work:** [Dribbble — @MinhazUM](https://dribbble.com/MinhazUM)
-- **LinkedIn:** [linkedin.com/in/minhazum](https://www.linkedin.com/in/minhazum/)
-- **GitHub:** [github.com/Minhazumr](https://github.com/Minhazumr)
-
-## 📌 Start here
-
-1. **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** — offline Bangla/Banglish/English understanding in ≤5 MB.
-2. **[Amulator](https://github.com/Minhazumr/Amulator)** — agent-first Android testing.
-
----
-
-*Open to conversations about UX/product design, agent-first products, and building globally from Bangladesh — reach me via [LinkedIn](https://www.linkedin.com/in/minhazum/).*
