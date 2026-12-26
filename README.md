@@ -31,6 +31,7 @@ The agents execute. **The direction, the trade-offs, and the final decisions are
 | **[FAIR](https://github.com/Minhazumr/FAIR)** | ⚖️ Fairness Automated Integrity Register — public, **MIT-licensed**, **zero-money** and **headless** trust infrastructure: commitments with evidence, deterministic resolution, and signed receipts. FAIR never holds, moves, or settles funds. |
 | **[TinyBangla](https://github.com/Minhazumr/TinyBangla)** | 🪶 A **≤2 MB** offline Bangla / Banglish / English model — small enough to run where connectivity and hardware are limited. |
 | **[Amulator](https://github.com/Minhazumr/Amulator)** | An agent-first Android testing emulator, designed for **agents and humans** working together. |
+| **[TinyBAI](https://github.com/Minhazumr/TinyBAI)** | Tiny Bangla AI — an **in-development**, **under 5 MB** offline Bangla / Banglish / English in-app AI, with chat on/off and tool calling with confirmation. **Apache-2.0**. |
 
 > I state limits as prominently as results — see each project's README and evaluation notes for what is proven, what is partial, and what is still unknown.
 
