@@ -22,6 +22,31 @@ What I do is **lead and orchestrate agent teams**. I design the roles, the flows
 
 The agents execute. **The direction, the trade-offs, and the final decisions are mine.**
 
+### The teams
+
+| Team | Size | What it does |
+| --- | --- | --- |
+| **My Team** (permanent) | 38 roles | Product, UX/UI, graphic & motion design, engineering, QA, legal, business analysis, video production, and global specialist seats |
+| **The office** (project teams) | 21 posts | Dedicated teams for my protocol and marketplace work — research, design, build, and review per project |
+| **External code teams** | 2 teams, 29 seats | Heavy code work and independent verification, reporting into the same gates |
+
+That is **88 agent seats** in total. Seats are defined roles with charters, skills, and reporting lines — not 88 agents running at once. Work is dispatched to the seats a task actually needs.
+
+### Orchestration
+
+- **Micro-decomposition.** Every task is broken down to micro-tasks and assigned to the matching specialist role only — a motion task goes to the motion designer, a legal question to the legal specialist. No generalist slop.
+- **Hierarchy with one accountable human.** Teams report through a project manager to my COO agent, and to me. I decide core scope, product direction, money, and anything public or irreversible. Non-core technical decisions are delegated so work never sits waiting at a gate I own.
+- **Review gates, not vibes.** Specialist review plus independent verification gates every deliverable. Teams counter-check each other — nobody verifies their own work. Tests, evaluations, and measured results are the proof; limits are stated as prominently as results.
+- **A decision protocol for hard calls.** For contested decisions I run a council: one side proposes, a counter-team attacks the proposal, and a judge decides on evidence. Dissent is recorded, not deleted.
+
+### Automation
+
+- **Always-on operations.** Scheduled checks monitor project trackers, build queues, and team status through the day. Queued work is chained automatically so agents with quota never sit idle, and idle seats get refilled with verified-input work — never filler.
+- **Automation with guardrails.** Agents work under per-task permissions with caps, expiry, audit trails, and instant revocation. Anything that writes, spends, sends, or publishes needs confirmation first. Automation prepares and executes; it does not quietly decide.
+- **Evidence pipelines.** CI, test suites, evaluation harnesses, and hash-verified handoffs between teams, so a claim like "done" always points at something checkable.
+
+This is the practice behind every project below: **agent-first products, human-accountable direction.**
+
 ## 🔭 What I'm building
 
 **Agent-first products** — personal projects, built AI-assisted under my direction. The public ones:
