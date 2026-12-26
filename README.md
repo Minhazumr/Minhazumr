@@ -22,28 +22,39 @@ What I do is **lead and orchestrate agent teams**. I design the roles, the flows
 
 The agents execute. **The direction, the trade-offs, and the final decisions are mine.**
 
-### The teams
+### Structure: 1 COO, 5 team leaders, 88 employees
 
-| Team | Size | What it does |
+I sit at the top as owner. Under me, one COO agent runs operations, and **5 team leaders** each run their own team of specialist employees:
+
+| Team leader | Employees under them | What the team does |
 | --- | --- | --- |
-| **My Team** (permanent) | 38 roles | Product, UX/UI, graphic & motion design, engineering, QA, legal, business analysis, video production, and global specialist seats |
-| **The office** (project teams) | 21 posts | Dedicated teams for my protocol and marketplace work — research, design, build, and review per project |
-| **External code teams** | 2 teams, 29 seats | Heavy code work and independent verification, reporting into the same gates |
+| **Project Manager** | 38 roles in 5 pods (Product & Business, Design, Engineering, AI, Quality & Risk), each pod with its own lead | Product, UX/UI, graphic & motion design, engineering, QA, legal, business analysis, video production |
+| **2 project team leaders** | 21 posts across 2 project teams | Dedicated research, design, build, and review for my protocol and marketplace work |
+| **Heavy-code team leader** | 23 seats | Large code work, counter-team attacks on proposals, independent verification of other teams' output |
+| **Code & QA team leader** | 6 seats | Frontend, motion/graphic, UX/UI, and QA seats; tests the heavy-code team's work |
 
-That is **88 agent seats** in total. Seats are defined roles with charters, skills, and reporting lines — not 88 agents running at once. Work is dispatched to the seats a task actually needs.
+That is **88 agent seats** in total. Seats are defined roles with charters, skills, and reporting lines — not 88 agents running at once. Work is dispatched to the seats a task actually needs, and every employee reports up through their team leader to the COO, and to me.
+
+### ⚖️ The court: disputes, decisions, and gates
+
+This is the part most agent setups skip, and it is where quality is actually decided.
+
+- **A court for contested decisions.** Hard calls go to a council run like a court: one side **proposes**, a counter-team **attacks** the proposal, and an independent **judge decides on evidence**. The losing side can appeal into another loop, attacking the judgment itself. Dissent is recorded permanently, never deleted. I only overrule the court on core scope, product direction, money, or irreversible actions.
+- **Independent gates that can say FAIL.** QA, senior code review, anti-slop design checks, security, legal, and UX are independent of the teams they judge. A UX FAIL blocks UI delivery. A legal RED stops the work. A security FAIL blocks release. No team leader can waive a gate FAIL on their own team's work — only the COO (non-core) or I (core/design) can accept that risk, on the record.
+- **Nobody verifies their own work.** Teams counter-check each other: the heavy-code team verifies other teams' output, the code & QA team tests the heavy-code team's work, and a final independent check runs before anything is pushed or published.
+- **Evidence, not claims.** "Done" must point at something checkable — tests, evaluations, measured results, hash-verified handoffs. Limits are stated as prominently as results.
+- **Escalation ladder.** Specialist → pod lead → team leader → COO → me. Security/legal red flags and gate FAILs skip straight to the COO with evidence. Core decisions always reach me.
 
 ### Orchestration
 
-- **Micro-decomposition.** Every task is broken down to micro-tasks and assigned to the matching specialist role only — a motion task goes to the motion designer, a legal question to the legal specialist. No generalist slop.
-- **Hierarchy with one accountable human.** Teams report through a project manager to my COO agent, and to me. I decide core scope, product direction, money, and anything public or irreversible. Non-core technical decisions are delegated so work never sits waiting at a gate I own.
-- **Review gates, not vibes.** Specialist review plus independent verification gates every deliverable. Teams counter-check each other — nobody verifies their own work. Tests, evaluations, and measured results are the proof; limits are stated as prominently as results.
-- **A decision protocol for hard calls.** For contested decisions I run a council: one side proposes, a counter-team attacks the proposal, and a judge decides on evidence. Dissent is recorded, not deleted.
+- **Micro-decomposition.** Every task is broken down to micro-tasks and assigned to the matching specialist employee only — a motion task goes to the motion designer, a legal question to the legal specialist. No generalist slop.
+- **Delegated non-core decisions.** Team leaders and the COO decide technical and operational matters themselves so work never sits waiting at a gate. I decide core scope, product direction, money, and anything public or irreversible.
 
 ### Automation
 
 - **Always-on operations.** Scheduled checks monitor project trackers, build queues, and team status through the day. Queued work is chained automatically so agents with quota never sit idle, and idle seats get refilled with verified-input work — never filler.
 - **Automation with guardrails.** Agents work under per-task permissions with caps, expiry, audit trails, and instant revocation. Anything that writes, spends, sends, or publishes needs confirmation first. Automation prepares and executes; it does not quietly decide.
-- **Evidence pipelines.** CI, test suites, evaluation harnesses, and hash-verified handoffs between teams, so a claim like "done" always points at something checkable.
+- **Evidence pipelines.** CI, test suites, evaluation harnesses, and hash-verified handoffs between teams, so every claim points at proof.
 
 This is the practice behind every project below: **agent-first products, human-accountable direction.**
 
